@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Messages d'amour</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="love.js"></script>
+</head>
+<body>
+  <div class="hearts-bg" aria-hidden="true"></div>
+
+  <main class="page">
+    <nav class="topnav">
+      <a href="index.html" class="button button--ghost">← Accueil</a>
+    </nav>
+
+    <section class="love-hero reveal visible">
+      <span class="section-label">Messages d'amour</span>
+      <h1>Chaque photo, <em>un je t'aime</em></h1>
+      <p>Laisse défiler nos souvenirs... chacun porte un message rien que pour toi.</p>
+    </section>
+
+    <section class="slideshow reveal visible">
+      <div class="slideshow__frame">
+        <img class="slideshow__img is-active" src="image/Image.jpg" alt="Souvenir">
+        <div class="slideshow__caption">
+          <p class="slideshow__message"></p>
+        </div>
+        <button class="slideshow__arrow slideshow__arrow--prev" aria-label="Précédent">‹</button>
+        <button class="slideshow__arrow slideshow__arrow--next" aria-label="Suivant">›</button>
+      </div>
+      <div class="slideshow__dots"></div>
+    </section>
+
+    <section class="love-notes reveal visible">
+      <span class="section-label">Encore plus de tendresse</span>
+      <div class="love-notes__ticker">
+        <div class="love-notes__track"></div>
+      </div>
+    </section>
+
+    <footer class="footer">Fait avec ♥ pour toi</footer>
+  </main>
+</body>
+</html>
